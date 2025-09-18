@@ -1,0 +1,139 @@
+# Root .gitignore for full-stack project (React/Vite frontend + FastAPI/Python backend)
+# Docs: https://git-scm.com/docs/gitignore
+
+############################
+# OS / Editor / Misc
+############################
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# Editors
+.vscode/
+.idea/
+*.code-workspace
+.history/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+############################
+# Environment files
+############################
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+
+############################
+# Node / Vite (frontend)
+############################
+node_modules/
+frontend/node_modules/
+
+# Vite build cache and output
+.vite/
+frontend/.vite/
+dist/
+frontend/dist/
+
+# Other build artifacts
+.build/
+build/
+frontend/build/
+
+# Test coverage
+coverage/
+frontend/coverage/
+
+# Tooling caches
+.eslintcache
+.parcel-cache/
+.astro/
+
+############################
+# Python (backend)
+############################
+# Byte-compiled / optimized / DLL files
+__pycache__/
+backend/__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+backend/build/
+develop-eggs/
+dist/
+backend/dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env/
+.venv/
+venv/
+backend/.env/
+backend/.venv/
+backend/venv/
+
+# Unit test / coverage reports
+.pytest_cache/
+backend/.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Type checker caches
+.mypy_cache/
+.pytype/
+.pyre/
+.pylint.d/
+.tox/
+.nox/
+
+############################
+# App data / uploads
+############################
+# Ignore uploaded files (kept outside version control). Create a .gitkeep if you need the folder.
+backend/uploads/
+
+############################
+# Misc project-specific
+############################
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
